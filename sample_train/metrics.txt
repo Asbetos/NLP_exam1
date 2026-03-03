@@ -1,0 +1,6 @@
+Model iteration, train score, test score
+baseline,  0.9013832802420182 ,0.9013832802420182
+hybrid-word + character tf-idf, 0.897531431556789, 0.897531431556789
+soft-voting-ensemble, 0.9744500408237404, 0.9101425125259944
+stacking-ensemble,  0.9564, 0.9041
+
